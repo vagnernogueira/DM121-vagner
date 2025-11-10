@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio profissional de Vagner Nogueira - Desenvolvedor Front-end especializado em desenvolvimento web moderno">
+    <meta name="author" content="Vagner Nogueira">
+    <meta name="keywords" content="desenvolvedor, front-end, web design, portfólio, HTML, CSS, JavaScript">
+    <title>Vagner Nogueira - Desenvolvedor Front-end</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="vertical-nav">
+        <button class="theme-toggle" aria-label="Alternar tema">
+            <img src="icons/sun.svg" alt="Alternar tema" width="20" height="20">
+        </button>
+        <ul class="vertical-nav-list">
+            <li>
+                <a href="#home" class="vertical-nav-link active" aria-label="Home" title="Home">
+                    <img src="icons/home.svg" alt="Home" width="20" height="20">
+                </a>
+            </li>
+            <li>
+                <a href="#services" class="vertical-nav-link" aria-label="Serviços" title="Serviços">
+                    <img src="icons/services.svg" alt="Serviços" width="20" height="20">
+                </a>
+            </li>
+            <li>
+                <a href="#education" class="vertical-nav-link" aria-label="Educação" title="Educação">
+                    <img src="icons/resume.svg" alt="Educação" width="20" height="20">
+                </a>
+            </li>
+            <li>
+                <a href="#work" class="vertical-nav-link" aria-label="Trabalhos" title="Trabalhos">
+                    <img src="icons/work.svg" alt="Trabalhos" width="20" height="20">
+                </a>
+            </li>
+            <li>
+                <a href="#blog" class="vertical-nav-link" aria-label="Blog" title="Blog">
+                    <img src="icons/blog.svg" alt="Blog" width="20" height="20">
+                </a>
+            </li>
+            <li>
+                <a href="#contact" class="vertical-nav-link" aria-label="Contato" title="Contato">
+                    <img src="icons/contact.svg" alt="Contato" width="20" height="20">
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <aside class="sidebar">
+        <div class="profile">
+            <img src="images/profile.webp" alt="Foto de perfil de Vagner Nogueira" class="profile-image">
+            <h1 class="profile-name">Vagner Nogueira</h1>
+            <p class="profile-title">Front-end Developer</p>
+            
+            <div class="social-icons">
+                <a href="#" class="social-icon" aria-label="Facebook">
+                    <img src="icons/facebook.svg" alt="Facebook" width="20" height="20">
+                </a>
+                <a href="#" class="social-icon" aria-label="Instagram">
+                    <img src="icons/instagram.svg" alt="Instagram" width="20" height="20">
+                </a>
+                <a href="#" class="social-icon" aria-label="Twitter">
+                    <img src="icons/twitter.svg" alt="Twitter" width="20" height="20">
+                </a>
+                <a href="#" class="social-icon" aria-label="LinkedIn">
+                    <img src="icons/linkedin.svg" alt="LinkedIn" width="20" height="20">
+                </a>
+                <a href="#" class="social-icon" aria-label="YouTube">
+                    <img src="icons/youtube.svg" alt="YouTube" width="20" height="20">
+                </a>
+                <a href="#" class="social-icon" aria-label="Dribbble">
+                    <img src="icons/dribbble.svg" alt="Dribbble" width="20" height="20">
+                </a>
+            </div>
+        </div>
+
+        <div class="personal-info">
+            <div class="info-item">
+                <span class="info-label">Idade:</span>
+                <span class="info-value">42</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Residência:</span>
+                <span class="info-value">BR</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Freelance:</span>
+                <span class="info-value available">Disponível</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">Endereço:</span>
+                <span class="info-value">Belém, Pará</span>
+            </div>
+        </div>
+
+        <div class="languages">
+            <h2 class="section-subtitle">Idiomas</h2>
+            <ul class="language-list">
+                <li class="language-item">
+                    <div class="language-header">
+                        <span class="language-name">Português</span>
+                        <span class="language-percent">100%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 100%"></div>
+                    </div>
+                </li>
+                <li class="language-item">
+                    <div class="language-header">
+                        <span class="language-name">Inglês</span>
+                        <span class="language-percent">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%"></div>
+                    </div>
+                </li>
+                <li class="language-item">
+                    <div class="language-header">
+                        <span class="language-name">Espanhol</span>
+                        <span class="language-percent">65%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 65%"></div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="skills">
+            <h2 class="section-subtitle">Habilidades</h2>
+            <ul class="skills-list">
+                <li class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">HTML/CSS</span>
+                        <span class="skill-percent">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 90%"></div>
+                    </div>
+                </li>
+                <li class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">JavaScript</span>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 75%"></div>
+                    </div>
+                </li>
+                <li class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">React ou Vue.js</span>
+                        <span class="skill-percent">75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 75%"></div>
+                    </div>
+                </li>
+                <li class="skill-item">
+                    <div class="skill-header">
+                        <span class="skill-name">UI/UX Design</span>
+                        <span class="skill-percent">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%"></div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="extra-skills">
+            <h2 class="section-subtitle">Habilidades Extras</h2>
+            <ul class="extra-skills-list">
+                <li>Git/GitHub</li>
+                <li>Responsive Design</li>
+                <li>PHP</li>
+                <li>Node.js</li>
+                <li>Wordpress</li>
+                <li>SEO</li>
+            </ul>
+        </div>
+
+        <a href="#" class="btn btn-primary download-cv">Download CV</a>
+    </aside>
+
+    <main class="main-content">
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Eu sou Vagner Nogueira <span class="highlight">Front-end</span> Developer</h2>
+                <p class="hero-description">
+                    Transformo ideias em experiências digitais memoráveis. Com paixão por código limpo e design intuitivo, 
+                    crio interfaces que conectam pessoas e tecnologia de forma natural e elegante.
+                </p>
+                <a href="#contact" class="btn btn-primary">Contratar-me</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-person.png" alt="Vagner Nogueira" class="person-image">
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="section-header">
+                <h2 class="section-title">Meus Serviços</h2>
+                <p class="section-description">
+                    Ofereço soluções completas em desenvolvimento web, desde a concepção até a implementação final. 
+                    Cada projeto é tratado com atenção aos detalhes e foco na experiência do usuário.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img src="icons/web-development.svg" alt="Ícone Desenvolvimento Web">
+                    </div>
+                    <h3 class="service-title">Desenvolvimento Web</h3>
+                    <p class="service-description">
+                        Criação de sites e aplicações web modernas, responsivas e otimizadas. Utilizando as 
+                        melhores práticas e tecnologias atuais do mercado para garantir performance e escalabilidade.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img src="icons/ui-design.svg" alt="Ícone UI/UX Design">
+                    </div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-description">
+                        Design de interfaces intuitivas e atrativas que priorizam a experiência do usuário. 
+                        Foco em usabilidade, acessibilidade e estética para criar produtos digitais encantadores.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img src="icons/responsive.svg" alt="Ícone Design Responsivo">
+                    </div>
+                    <h3 class="service-title">Design Responsivo</h3>
+                    <p class="service-description">
+                        Desenvolvimento de layouts que se adaptam perfeitamente a qualquer dispositivo. 
+                        Seu site funcionará impecavelmente em smartphones, tablets e desktops.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img src="icons/game-design.svg" alt="Ícone Game Design">
+                    </div>
+                    <h3 class="service-title">Game Design</h3>
+                    <p class="service-description">
+                        Criação de experiências interativas e jogos web envolventes. Desenvolvimento de mecânicas 
+                        interessantes e interfaces gamificadas para engajar seus usuários.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img src="icons/photography.svg" alt="Ícone Fotografia">
+                    </div>
+                    <h3 class="service-title">Fotografia</h3>
+                    <p class="service-description">
+                        Produção de conteúdo visual profissional para seus projetos digitais. Fotografia de 
+                        produtos, retratos corporativos e imagens que contam histórias.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">
+                        <img src="icons/marketing.svg" alt="Ícone Marketing">
+                    </div>
+                    <h3 class="service-title">Marketing</h3>
+                    <p class="service-description">
+                        Estratégias digitais para aumentar sua presença online. SEO, marketing de conteúdo e 
+                        otimização de conversão para fazer seu negócio crescer na internet.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+            <div class="section-header">
+                <h2 class="section-title">Planos de Preços</h2>
+                <p class="section-description">
+                    Escolha o plano ideal para seu projeto. Flexibilidade e transparência são fundamentais 
+                    para uma parceria de sucesso. Todos os planos incluem suporte dedicado.
+                </p>
+            </div>
+
+            <div class="pricing-grid">
+                <article class="pricing-card">
+                    <div class="plan-header">
+                        <h3 class="plan-name">Silver</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">0.00</span>
+                            <span class="period">/hour</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li class="feature-item included">Landing Page</li>
+                        <li class="feature-item included">Responsive Design</li>
+                        <li class="feature-item included">Premium Support</li>
+                        <li class="feature-item excluded">Custom Template</li>
+                        <li class="feature-item excluded">5 Pages</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Encomendar Agora</a>
+                </article>
+
+                <article class="pricing-card featured">
+                    <div class="plan-header">
+                        <h3 class="plan-name">Gold</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">50.00</span>
+                            <span class="period">/hour</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li class="feature-item included">Landing Page</li>
+                        <li class="feature-item included">Responsive Design</li>
+                        <li class="feature-item included">Premium Support</li>
+                        <li class="feature-item included">Custom Template</li>
+                        <li class="feature-item excluded">5 Pages</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Encomendar Agora</a>
+                </article>
+
+                <article class="pricing-card">
+                    <div class="plan-header">
+                        <h3 class="plan-name">Platinum</h3>
+                        <div class="plan-price">
+                            <span class="currency">$</span>
+                            <span class="amount">80.00</span>
+                            <span class="period">/hour</span>
+                        </div>
+                    </div>
+                    <ul class="plan-features">
+                        <li class="feature-item included">Landing Page</li>
+                        <li class="feature-item included">Responsive Design</li>
+                        <li class="feature-item included">Premium Support</li>
+                        <li class="feature-item included">Custom Template</li>
+                        <li class="feature-item included">5 Pages</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Encomendar Agora</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="recommendations" class="recommendations">
+            <div class="section-header">
+                <h2 class="section-title">Recomendações</h2>
+                <p class="section-description">
+                    O que meus clientes dizem sobre o trabalho realizado. Feedback genuíno de profissionais 
+                    que confiaram em mim para transformar suas ideias em realidade.
+                </p>
+            </div>
+
+            <div class="recommendations-grid">
+                <article class="recommendation-card">
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <h3 class="recommendation-title">Profissional Excepcional</h3>
+                    <p class="recommendation-text">
+                        Vagner entregou um site que superou todas as minhas expectativas. Sua atenção aos detalhes 
+                        e capacidade de transformar conceitos em design funcional é impressionante. Recomendo fortemente!
+                    </p>
+                    <div class="recommender">
+                        <img src="images/client1.jpg" alt="Foto de James Rivera" class="recommender-image">
+                        <div class="recommender-info">
+                            <h4 class="recommender-name">James Rivera</h4>
+                            <p class="recommender-role">Graphic Designer</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="recommendation-card">
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <h3 class="recommendation-title">Resultado Extraordinário</h3>
+                    <p class="recommendation-text">
+                        Trabalhar com Vagner foi uma experiência fantástica. Ele compreendeu perfeitamente nossa visão 
+                        e entregou uma plataforma que elevou nossa presença digital. Profissionalismo e qualidade garantidos!
+                    </p>
+                    <div class="recommender">
+                        <img src="images/client2.jpg" alt="Foto de Tiruvelly Onret" class="recommender-image">
+                        <div class="recommender-info">
+                            <h4 class="recommender-name">Tiruvelly Onret</h4>
+                            <p class="recommender-role">CEO da ABC Corp</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="recommendation-card">
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <h3 class="recommendation-title">Parceria de Sucesso</h3>
+                    <p class="recommendation-text">
+                        A expertise técnica do Vagner combinada com sua criatividade resultou em um projeto incrível. 
+                        Sua comunicação clara e prazos respeitados tornaram todo o processo muito eficiente. Excelente!
+                    </p>
+                    <div class="recommender">
+                        <img src="images/client3.jpg" alt="Foto de Mauri Maromi" class="recommender-image">
+                        <div class="recommender-info">
+                            <h4 class="recommender-name">Mauri Maromi</h4>
+                            <p class="recommender-role">Web Designer</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="education" class="education">
+            <div class="section-header">
+                <h2 class="section-title">Educação</h2>
+                <p class="section-description">
+                    Minha jornada de aprendizado contínuo em desenvolvimento web e design. 
+                    Sempre em busca de novos conhecimentos e certificações para oferecer o melhor aos meus clientes.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">2015-2019</span>
+                        <h3 class="timeline-title">Universidade Federal do <span class="highlight">Pará</span></h3>
+                        <p class="timeline-degree">Bacharelado em Ciência da Computação</p>
+                        <p class="timeline-description">
+                            Formação sólida em fundamentos de programação, estruturas de dados, algoritmos e desenvolvimento 
+                            de software. Participação ativa em projetos de extensão focados em desenvolvimento web e 
+                            tecnologias front-end.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">2020-2021</span>
+                        <h3 class="timeline-title">Bootcamp <span class="highlight">Full Stack</span></h3>
+                        <p class="timeline-degree">Rocketseat - Especialização em React</p>
+                        <p class="timeline-description">
+                            Programa intensivo de desenvolvimento web moderno, com foco em React, Node.js e boas práticas 
+                            de programação. Desenvolvimento de projetos reais e aplicação de metodologias ágeis. 
+                            Aprofundamento em arquitetura de software e padrões de projeto.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">2022-2023</span>
+                        <h3 class="timeline-title">UI/UX Design <span class="highlight">Professional</span></h3>
+                        <p class="timeline-degree">Google UX Design Certificate</p>
+                        <p class="timeline-description">
+                            Certificação profissional em design de experiência do usuário, cobrindo pesquisa de usuário, 
+                            prototipagem, testes de usabilidade e princípios de design. Desenvolvimento de portfólio com 
+                            projetos focados em acessibilidade e design inclusivo.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">2025</span>
+                        <h3 class="timeline-title">Pós-Graduação em <span class="highlight">Desenvolvimento Mobile e Cloud Computing</span></h3>
+                        <p class="timeline-degree">INATEL - Instituto Nacional de Telecomunicações</p>
+                        <p class="timeline-description">
+                            Especialização em desenvolvimento de aplicações mobile nativas e híbridas para iOS e Android, 
+                            arquitetura de soluções em cloud computing com AWS, Azure e Google Cloud. Estudo aprofundado 
+                            de DevOps, containers, microsserviços e práticas de CI/CD para aplicações modernas. Desenvolvimento web
+                            com HTML5, CSS e JavaScript.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="work" class="work-history">
+            <div class="section-header">
+                <h2 class="section-title">Histórico de Trabalho</h2>
+                <p class="section-description">
+                    Minha trajetória profissional desenvolvendo soluções digitais inovadoras. 
+                    Experiência em projetos diversos, desde startups até grandes empresas estabelecidas.
+                </p>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">2023-Atual</span>
+                        <h3 class="timeline-title">Lead Front-end <span class="highlight">Developer</span></h3>
+                        <p class="timeline-company">TechNova Solutions - Belém/PA</p>
+                        <p class="timeline-description">
+                            Liderança técnica de equipe de desenvolvedores front-end, definição de arquitetura de projetos 
+                            e implementação de melhores práticas. Desenvolvimento de design systems e componentes reutilizáveis. 
+                            Mentoria de desenvolvedores juniores e revisão de código.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">2021-2023</span>
+                        <h3 class="timeline-title">Front-end <span class="highlight">Developer</span></h3>
+                        <p class="timeline-company">Digital Creators - São Paulo/SP</p>
+                        <p class="timeline-description">
+                            Desenvolvimento de aplicações web responsivas e progressivas (PWA) para diversos clientes. 
+                            Implementação de interfaces utilizando React, TypeScript e styled-components. Otimização de 
+                            performance e SEO, resultando em melhoria de 40% nos tempos de carregamento.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-icon"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-badge">2019-2021</span>
+                        <h3 class="timeline-title">Desenvolvedor Web <span class="highlight">Júnior</span></h3>
+                        <p class="timeline-company">WebStudio Amazônia - Belém/PA</p>
+                        <p class="timeline-description">
+                            Início da carreira profissional desenvolvendo sites institucionais e landing pages. 
+                            Aprendizado prático de HTML5, CSS3, JavaScript e WordPress. Colaboração em projetos 
+                            de e-commerce e implementação de designs responsivos para múltiplos dispositivos.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio">
+            <div class="section-header">
+                <h2 class="section-title">Portfólio</h2>
+                <p class="section-description">
+                    Uma seleção dos meus trabalhos mais recentes. Cada projeto representa um desafio único 
+                    e uma oportunidade de criar algo extraordinário e funcional.
+                </p>
+            </div>
+
+            <nav class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">Todos os Projetos</button>
+                <button class="filter-btn" data-filter="ui-design">UI Design</button>
+                <button class="filter-btn" data-filter="web-templates">Web Templates</button>
+                <button class="filter-btn" data-filter="logo">Logo</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+            </nav>
+
+            <div class="portfolio-grid">
+                <article class="portfolio-item" data-category="ui-design">
+                    <img src="https://picsum.photos/id/456/600/600.webp" alt="Projeto 1" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3 class="portfolio-title">Projeto 1</h3>
+                        <p class="portfolio-category">UI Design</p>
+                        <a href="#" class="portfolio-link">Ver Mais</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" data-category="web-templates">
+                    <img src="https://picsum.photos/id/180/600/600.webp" alt="Projeto 2" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3 class="portfolio-title">Projeto 2</h3>
+                        <p class="portfolio-category">Web Templates</p>
+                        <a href="#" class="portfolio-link">Ver Mais</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" data-category="logo">
+                    <img src="https://picsum.photos/id/201/600/600.webp" alt="Projeto 3" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3 class="portfolio-title">Projeto 3</h3>
+                        <p class="portfolio-category">Logo Design</p>
+                        <a href="#" class="portfolio-link">Ver Mais</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" data-category="branding">
+                    <img src="https://picsum.photos/id/367/600/600.webp" alt="Projeto 4" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3 class="portfolio-title">Projeto 4</h3>
+                        <p class="portfolio-category">Branding</p>
+                        <a href="#" class="portfolio-link">Ver Mais</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" data-category="ui-design">
+                    <img src="https://picsum.photos/id/430/600/600.webp" alt="Projeto 5" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3 class="portfolio-title">Projeto 5</h3>
+                        <p class="portfolio-category">UI Design</p>
+                        <a href="#" class="portfolio-link">Ver Mais</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" data-category="web-templates">
+                    <img src="https://picsum.photos/id/119/600/600.webp" alt="Projeto 6" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3 class="portfolio-title">Projeto 6</h3>
+                        <p class="portfolio-category">Web Templates</p>
+                        <a href="#" class="portfolio-link">Ver Mais</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" data-category="logo">
+                    <img src="https://picsum.photos/id/292/600/600.webp" alt="Projeto 7" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3 class="portfolio-title">Projeto 7</h3>
+                        <p class="portfolio-category">Logo Design</p>
+                        <a href="#" class="portfolio-link">Ver Mais</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" data-category="branding">
+                    <img src="https://picsum.photos/id/381/600/600.webp" alt="Projeto 8" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3 class="portfolio-title">Projeto 8</h3>
+                        <p class="portfolio-category">Branding</p>
+                        <a href="#" class="portfolio-link">Ver Mais</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" data-category="ui-design">
+                    <img src="https://picsum.photos/id/164/600/600.webp" alt="Projeto 9" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3 class="portfolio-title">Projeto 9</h3>
+                        <p class="portfolio-category">UI Design</p>
+                        <a href="#" class="portfolio-link">Ver Mais</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="blog" class="blog">
+            <div class="section-header">
+                <h2 class="section-title">Blog</h2>
+                <p class="section-description">
+                    Compartilho conhecimentos, dicas e tendências sobre desenvolvimento web e design. 
+                    Artigos práticos para ajudar você a criar experiências digitais melhores.
+                </p>
+            </div>
+
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <img src="https://picsum.photos/id/326/800/500.webp" alt="Como Fazer um Site: Guia Definitivo" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">10 Nov 2025</span>
+                            <span class="blog-category">Web Design</span>
+                        </div>
+                        <h3 class="blog-title"><a href="#">Como Fazer um Site: Guia Definitivo</a></h3>
+                        <p class="blog-excerpt">
+                            Um guia completo passo a passo para criar seu primeiro site do zero. Aprenda sobre 
+                            planejamento, design, desenvolvimento e publicação de forma clara e objetiva.
+                        </p>
+                        <a href="#" class="blog-link">Leia Mais →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <img src="https://picsum.photos/id/120/800/500.webp" alt="Melhores Práticas de UI/UX" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">08 Nov 2025</span>
+                            <span class="blog-category">UI/UX</span>
+                        </div>
+                        <h3 class="blog-title"><a href="#">Melhores Práticas de UI/UX</a></h3>
+                        <p class="blog-excerpt">
+                            Descubra os princípios fundamentais de design que tornam interfaces intuitivas e 
+                            agradáveis. Dicas práticas para melhorar a experiência dos seus usuários.
+                        </p>
+                        <a href="#" class="blog-link">Leia Mais →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <img src="https://picsum.photos/id/240/800/500.webp" alt="Como Fazer um Logo Design" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">05 Nov 2025</span>
+                            <span class="blog-category">Design</span>
+                        </div>
+                        <h3 class="blog-title"><a href="#">Como Fazer um Logo Design</a></h3>
+                        <p class="blog-excerpt">
+                            O processo criativo por trás de logos memoráveis. Entenda os fundamentos do design 
+                            de marca e como criar identidades visuais impactantes e duradouras.
+                        </p>
+                        <a href="#" class="blog-link">Leia Mais →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="contact-wrapper">
+                <div class="contact-form-container">
+                    <h2 class="section-title">Deixe Sua Info</h2>
+                    <form class="contact-form" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name" class="visually-hidden">Nome</label>
+                            <input type="text" id="name" name="name" placeholder="Seu Nome" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="visually-hidden">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Seu Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" class="visually-hidden">Assunto</label>
+                            <input type="text" id="subject" name="subject" placeholder="Assunto" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="visually-hidden">Mensagem</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Sua Mensagem" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+
+                <div class="contact-info-container">
+                    <h2 class="section-title">Informações de Contato</h2>
+                    <ul class="contact-details">
+                        <li class="contact-detail">
+                            <span class="detail-icon">📍</span>
+                            <div class="detail-content">
+                                <h3>Endereço</h3>
+                                <p>Belém-PA, Brasil</p>
+                            </div>
+                        </li>
+                        
+                        <li class="contact-detail">
+                            <span class="detail-icon">✉️</span>
+                            <div class="detail-content">
+                                <h3>Email</h3>
+                                <a href="mailto:contato@vagnernogueira.com">contato@vagnernogueira.com</a>
+                            </div>
+                        </li>
+                        
+                        <li class="contact-detail">
+                            <span class="detail-icon">📱</span>
+                            <div class="detail-content">
+                                <h3>Telefone</h3>
+                                <a href="tel:+5591999887766">+55 91 99988-7766</a>
+                            </div>
+                        </li>
+                        
+                        <li class="contact-detail">
+                            <span class="detail-icon">🌐</span>
+                            <div class="detail-content">
+                                <h3>Website</h3>
+                                <a href="https://vagnernogueira.com" target="_blank" rel="noopener noreferrer">www.vagnernogueira.com</a>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <img src="icons/facebook.svg" alt="Facebook" width="24" height="24">
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <img src="icons/twitter.svg" alt="Twitter" width="24" height="24">
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <img src="icons/linkedin.svg" alt="LinkedIn" width="24" height="24">
+                        </a>
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <img src="icons/github.svg" alt="GitHub" width="24" height="24">
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <div class="map-wrapper">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127639.20933945169!2d-48.52926535047665!3d-1.3411789407133015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x92a461af84756ce1%3A0x570d540215864c35!2zQmVsw6ltLCBQQQ!5e0!3m2!1spt-BR!2sbr!4v1762803469089!5m2!1spt-BR!2sbr"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen="true"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Mapa de localização">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logos">
+                    <img src="images/logo1.png" alt="Logo 1" class="footer-logo">
+                    <img src="images/logo2.png" alt="Logo 2" class="footer-logo">
+                    <img src="images/logo3.png" alt="Logo 3" class="footer-logo">
+                    <img src="images/logo4.png" alt="Logo 4" class="footer-logo">
+                </div>
+                <p class="copyright">© 2025 Todos os direitos reservados. Desenvolvido por Vagner Nogueira</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
